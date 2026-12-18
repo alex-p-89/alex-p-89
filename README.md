@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Alex 👋
 
-<!--
-**alex-p-89/alex-p-89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in developing high-performance desktop applications, telemetry tools, and data visualization software in **C++**.
 
-Here are some ideas to get you started:
+#### 🛠 Tech Stack
+* **Languages:** C++17 / C++20, C
+* **GUI & Graphics:** Dear ImGui, ImPlot, OpenGL, Win32 API, Qt
+* **Data & Protocols:** Binary/Text Log Parsing, Serial/COM, UDP/TCP, CSV Export
+* **Build Tools:** CMake, MinGW, MSVC, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Featured Project
+* **[TelemetryLogViewer](https://github.com/alex-p-89/TelemetryLogViewer)** — Zero-dependency GPU-accelerated desktop viewer for large telemetry datasets with physical/logical error diagnostics.
+
+#### 📫 Available for Freelance
+Open to custom engineering software, data visualizers, protocol parsers, and performance optimization tasks.
+* **Email:** [alexanderpetunin@mail.ru](mailto:alexanderpetunin@mail.ru)
